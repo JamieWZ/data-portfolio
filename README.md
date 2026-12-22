@@ -7,7 +7,7 @@ This portfolio showcases my skills in data analysis, data modeling, and business
 
 | Project | Domain | Completion Date | Tools | Summary |
 | --- | --- | --- | --- | --- |
-| ⭐[Influencer Campaign Analysis](#influencer-selection--campaign-performance-analysis)  | Digital Marketing | In Progress | Python, MySQL, Power BI | Developed an end-to-end data analytics solution for influencer selection and campaign performance evaluation. Integrated and standardized multiple heterogeneous datasets using Python, implemented data quality checks, and designed a dimensional data model in MySQL. Conducted SQL-based funnel analysis, creator segmentation, and cost-efficiency analysis, and developed interactive Power BI dashboards to support influencer selection and campaign budget allocation. |
+| [⭐Influencer Campaign Analysis](#influencer-selection--campaign-performance-analysis)  | Digital Marketing | In Progress | Python, MySQL, Power BI | Developed an end-to-end data analytics solution for influencer selection and campaign performance evaluation. Integrated and standardized multiple heterogeneous datasets using Python, implemented data quality checks, and designed a dimensional data model in MySQL. Conducted SQL-based funnel analysis, creator segmentation, and cost-efficiency analysis, and developed interactive Power BI dashboards to support influencer selection and campaign budget allocation. |
 | [Patient Appointment No-Show Analysis](#patient-appointment-no-show-analysis) | Healthcare | In Progress | Python, MySQL, Power BI | Identify factors associated with patient appointment no-shows. |
 
 ## Project Details
