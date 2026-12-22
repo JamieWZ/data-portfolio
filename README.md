@@ -1,2 +1,2 @@
-# data-portfolio
-A collection of data projects covering data cleaning, ETL, data modeling, SQL analysis, Python, and business intelligence.
+# Jamie's Data Portfolio
+Hi, this is Jamie! Welcome to my data portfolio
