@@ -13,7 +13,7 @@ This portfolio showcases my skills in data analysis, data modeling, and business
 ## Project Details
 
 ### Influencer Selection & Campaign Performance Analysis
-Digital Marketing · Python · MySQL · Power BI
+Digital Marketing · Python · MySQL · Power BI   
 View Full Project Repository
 #### Business Context
 项目的业务背景。
@@ -29,7 +29,7 @@ View Full Project Repository
 最有代表性的 Dashboard 截图。
 
 ### Patient Appointment No-Show Analysis
-Healthcare ·  MySQL · Power BI
+Healthcare ·  MySQL · Power BI   
 View Full Project Repository
 #### Business Context
 项目的业务背景。
