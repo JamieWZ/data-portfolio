@@ -30,7 +30,7 @@ View Full Project Repository
 
 
 ### Patient Appointment No-Show Analysis
-Healthcare ·  MySQL · Power BI   
+Healthcare ·  Python · MySQL · Power BI   
 View Full Project Repository   
 **Business Context:**   
 项目的业务背景。   
