@@ -14,19 +14,19 @@ This portfolio showcases my skills in data analysis, data modeling, and business
 
 ### Influencer Selection & Campaign Performance Analysis
 Digital Marketing · Python · MySQL · Power BI   
-View Full Project Repository
-**Business Context:**
-项目的业务背景。
-**Business Questions:**
-希望通过数据解决哪些业务问题。
-**Approach:**
-数据清洗、ETL、数据建模及分析方法。
-**Key Findings:**
-核心分析发现。
-**Business Recommendations:**
-基于分析结果提出的业务建议。
-**Dashboard Preview:**
-最有代表性的 Dashboard 截图。
+View Full Project Repository   
+**Business Context:**   
+项目的业务背景。   
+**Business Questions:**   
+希望通过数据解决哪些业务问题。   
+**Approach:**   
+数据清洗、ETL、数据建模及分析方法。   
+**Key Findings:**   
+核心分析发现。   
+**Business Recommendations:**   
+基于分析结果提出的业务建议。   
+**Dashboard Preview:**   
+最有代表性的 Dashboard 截图。   
 
 
 ### Patient Appointment No-Show Analysis
